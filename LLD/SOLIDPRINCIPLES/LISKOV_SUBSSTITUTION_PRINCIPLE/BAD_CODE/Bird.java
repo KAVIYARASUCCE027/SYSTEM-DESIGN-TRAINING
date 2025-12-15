@@ -1,0 +1,5 @@
+package LLD.SOLIDPRINCIPLES.LISKOV_SUBSSTITUTION_PRINCIPLE.BAD_CODE;
+
+public class Bird {
+    
+}
